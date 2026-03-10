@@ -1,0 +1,144 @@
+body {
+  font-family: "Bodoni Moda", serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #caf0f8, #f4f9ff);
+}
+
+/* HEADER */
+header {
+  background: linear-gradient(90deg, #023e8a, #48cae4);
+  color: white;
+  text-align: center;
+  padding: 25px;
+  font-size: 28px;
+  font-weight: bold;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* MAIN */
+main {
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* TITLE */
+h2 {
+  color: #023e8a;
+  font-size: 32px;
+  margin-bottom: 25px;
+}
+
+/* FORM CARD */
+form {
+  background: white;
+  padding: 30px;
+  width: 360px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 40px;
+}
+
+/* INPUT */
+input,
+textarea {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  height: 38px;
+  padding-left: 10px;
+  font-size: 15px;
+}
+
+textarea {
+  height: 80px;
+}
+
+/* BUTTON ADD */
+button {
+  margin-top: 10px;
+  background: linear-gradient(90deg, #023e8a, #48cae4);
+  border: none;
+  padding: 12px;
+  color: white;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* SEARCH */
+#searchBar {
+  margin-bottom: 30px;
+}
+
+#searchBar input {
+  width: 360px;
+}
+
+/* TABLE */
+table {
+  width: 700px;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* TABLE HEADER */
+thead {
+  background: linear-gradient(90deg, #023e8a, #48cae4);
+  color: white;
+}
+
+th,
+td {
+  padding: 14px;
+  text-align: center;
+}
+
+/* ROW */
+tbody tr {
+  border-bottom: 1px solid #eee;
+}
+
+tbody tr:hover {
+  background: #f1faff;
+}
+
+/* ACTION BUTTONS */
+.edit-btn {
+  background: #38b000;
+  padding: 6px 12px;
+  border-radius: 6px;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.delete-btn {
+  background: #d00000;
+  padding: 6px 12px;
+  border-radius: 6px;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.edit-btn:hover {
+  background: #2a8f00;
+}
+
+.delete-btn:hover {
+  background: #a00000;
+}
